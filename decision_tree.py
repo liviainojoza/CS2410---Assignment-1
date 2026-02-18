@@ -1,9 +1,9 @@
 #-------------------------------------------------------------------------
 # AUTHOR: Livia Inojoza
-# FILENAME: title of the source file
-# SPECIFICATION: description of the program
+# FILENAME: decision_tree.py
+# SPECIFICATION: This program imports data from contact_lens.csv and constructs a 2-depth decision tree
 # FOR: CS 4210- Assignment #1
-# TIME SPENT: how long it took you to complete the assignment
+# TIME SPENT: 3 hours
 #-----------------------------------------------------------*/
 
 #IMPORTANT NOTE: DO NOT USE ANY ADVANCED PYTHON LIBRARY TO COMPLETE THIS CODE SUCH AS numpy OR pandas.
@@ -43,4 +43,5 @@ clf.fit(X, Y)
 
 #plotting decision tree
 tree.plot_tree(clf, feature_names=['Age', 'Spectacle', 'Astigmatism', 'Tear'], class_names=['Yes','No'], filled=True, rounded=True)
+
 plt.show()
